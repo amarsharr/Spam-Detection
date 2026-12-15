@@ -20,6 +20,9 @@ This project is an NLP-based Spam Detection System that classifies text messages
 - Streamlit
 - VS Code
 
+## Live Demo
+https://spam-detection--nlp.streamlit.app/
+
 ## Model Performance
 The trained model achieved **97.19% accuracy**.
 
